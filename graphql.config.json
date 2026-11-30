@@ -1,0 +1,4 @@
+{
+  "schema": "https://lifeless-vampire-j94v6qjv9rp3qqwp-3000.app.github.dev/graphql",
+  "documents": "src/api/graphql/**/*.{js,jsx}"
+}
